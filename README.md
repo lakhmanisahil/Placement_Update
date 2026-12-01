@@ -35,8 +35,8 @@ Improve your logical thinking -> improve your work -> improve your speaking skil
 Improve your coding --> you should understand large codebases like byheart 👌
 
 Interview done:
-Skild AI
-Kalam Labs
-Waterfly
+-> Skild AI
+-> Kalam Labs
+-> Waterfly
 .
 .--------> have patience
