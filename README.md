@@ -33,3 +33,10 @@ Its your time Sahil Lakhmani--> this is for which you were working hard for thes
 
 Improve your logical thinking -> improve your work -> improve your speaking skills -> go and create the impact.
 Improve your coding --> you should understand large codebases like byheart 👌
+
+Interview done:
+Skild AI
+Kalam Labs
+Waterfly
+.
+.--------> have patience
