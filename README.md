@@ -40,3 +40,9 @@ Interview done:
 -> Waterfly
 .
 .--------> have patience
+
+As an update,................................... currently I have to reapply for the role of LAT Aerospace, Sapien Robotics as well as other robotics & drones companies.
+
+
+
+
