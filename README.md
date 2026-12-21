@@ -38,11 +38,14 @@ Interview done:
 -> Skild AI
 -> Kalam Labs
 -> Waterfly
-.
+-> Tredence(idk how ;-})
 .--------> have patience
 
 As an update,................................... currently I have to reapply for the role of LAT Aerospace, Sapien Robotics as well as other robotics & drones companies.
 
+Applied for FOCAS LAB, IISC Bangalore
+and got a reply from Skild AI as well as from Waterfly.
+Skild AI: I will prepare and give interview for full-time from April 2027
+Waterfly: I will discuss with them after 26th Dec 2026 (Saturday)
 
-
-
+FOCAS lab, IISc: Interview results are on 25th Dec 2026 (Merry Christmas)
